@@ -1,0 +1,5 @@
+mlruns/
+artifacts/
+outputs/
+features_train_*.parquet
+.ipynb_checkpoints/

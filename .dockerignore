@@ -1,0 +1,6 @@
+mlruns/
+artifacts/
+outputs/
+*.parquet
+submission.csv
+.ipynb_checkpoints/
